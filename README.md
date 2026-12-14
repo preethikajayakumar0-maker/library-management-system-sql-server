@@ -1,4 +1,4 @@
-# Library Management System using SQL Server 📚
+# Library Management System using SQL Server 
 
 ## About the Project
 
